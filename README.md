@@ -1,3 +1,7 @@
+> **Speculative modeling / educational simulation only; not medical advice; no clinical claims.** Not a clinical tool.
+
+**Live app:** <https://caitlynrandels-del.github.io/Simulation-Platform-ORO-/> (front-end only: `Oro Clinical Interface`, also served as `index.html`). It expects the Python backend at `http://127.0.0.1:8000`, so data panels stay empty unless you run that backend locally.
+
 OROBORO CLINICAL SIMULATION PLATFORM
 =====================================
 
