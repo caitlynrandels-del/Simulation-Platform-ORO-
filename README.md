@@ -150,3 +150,8 @@ No spheres visible in the 3D view:
   - Try scrolling to zoom in — spheres may be too small/far to see
     at the default zoom level depending on population size# Simulation-Platform-ORO-
 Agent-based epidemiological modeling engine with stateful patient agents, transmission dynamics, risk scoring, hospital resource forecasting, synthetic population generation, and live telemetry APIs powering a Three.js clinical visualization dashboard
+
+## Copyright / License
+Copyright (c) 2026 Caitlyn Connor Randels. All rights reserved.
+
+Viewing and interacting with the site at https://ccrandels.com/ is permitted. Copying, modifying, redistributing, or reusing the code, design, data, or concepts (including Oroboro, Orb logic, Unified System, and RMF) without written permission is prohibited.
